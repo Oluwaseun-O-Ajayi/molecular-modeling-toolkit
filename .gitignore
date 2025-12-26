@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data files (don't commit your actual research data)
+data/*.csv
+data/*.pdb
+data/*.xtc
+data/*.trr
+!data/README.md
+
+# Results (generated plots)
+results/*.png
+results/*.pdf
+results/*.svg
+!results/README.md
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Molecular modeling software temp files
+*.log
+*.out
+*.err
+*.mdp
+*.tpr
+*.edr
+*.cpt
+*.gro
+*.top
+*.itp
+*.ndx
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Large trajectory files
+*.dcd
+*.nc
+*.netcdf
